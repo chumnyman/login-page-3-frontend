@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/style.css">
+  <title>Login Page</title>
+</head>
+
+<body>
+  <main class="form-container">
+    <div class="form-header">
+      <h1>Welcome back!</h1>
+      <p>Please sign in to continue</p>
+    </div>
+    <form onsubmit="return false" class="form-content">
+      <div class="submission-wrapper">
+        <label class="aria-hidden form-field-wrapper">
+          <span>Email</span>
+          <input id="email-field" class="form-field" type="email" name="email" id="email" placeholder="Email...">
+        </label>
+
+        <label class="aria-hidden form-field-wrapper">
+          <span>Password</span>
+          <input id="password-field" class="form-field" type="password" name="password" id="password"
+            placeholder="Password...">
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="show-password" class="checkbox-input" name="show-password">
+            Show Password?
+          </label>
+
+          <label class="checkbox-label">
+            <input id="remember-password" class="checkbox-input" type="checkbox" name="remember-password">
+            Remember Password?
+          </label>
+        </label>
+
+        <button class="form-submit-btn" type="submit">Login</button>
+        <hr>
+      </div>
+      <p class="alt-action-text">Don't have an account? <a class="alt-action-link" href="#">Sign up now</a></p>
+    </form>
+  </main>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+
+</html>
